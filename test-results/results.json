@@ -1,0 +1,228 @@
+{
+  "config": {
+    "configFile": "/Users/maleeshagimhan/Downloads/playwright-framework-2/playwright.config.ts",
+    "rootDir": "/Users/maleeshagimhan/Downloads/playwright-framework-2/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/maleeshagimhan/Downloads/playwright-framework-2/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/Users/maleeshagimhan/Downloads/playwright-framework-2/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/maleeshagimhan/Downloads/playwright-framework-2/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/Users/maleeshagimhan/Downloads/playwright-framework-2/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/maleeshagimhan/Downloads/playwright-framework-2/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/Users/maleeshagimhan/Downloads/playwright-framework-2/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "/Users/maleeshagimhan/Downloads/playwright-framework-2/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "mobile-chrome",
+        "name": "mobile-chrome",
+        "testDir": "/Users/maleeshagimhan/Downloads/playwright-framework-2/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "3way",
+    "version": "1.60.0",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "login.spec.ts",
+      "file": "login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Login Page",
+          "file": "login.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "Successful login",
+              "file": "login.spec.ts",
+              "line": 14,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "should login with valid user credentials and land on dashboard @smoke",
+                  "ok": false,
+                  "tags": [
+                    "smoke"
+                  ],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 0,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 15834,
+                          "error": {
+                            "message": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('heading', { name: /sign in/i }) to be visible\u001b[22m\n",
+                            "stack": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('heading', { name: /sign in/i }) to be visible\u001b[22m\n\n    at LoginPage.waitForVisible (/Users/maleeshagimhan/Downloads/playwright-framework-2/pages/BasePage.ts:120:19)\n    at LoginPage.isLoaded (/Users/maleeshagimhan/Downloads/playwright-framework-2/pages/LoginPage.ts:34:16)\n    at LoginPage.open (/Users/maleeshagimhan/Downloads/playwright-framework-2/pages/LoginPage.ts:44:16)\n    at /Users/maleeshagimhan/Downloads/playwright-framework-2/tests/login.spec.ts:9:5",
+                            "location": {
+                              "file": "/Users/maleeshagimhan/Downloads/playwright-framework-2/pages/BasePage.ts",
+                              "column": 19,
+                              "line": 120
+                            },
+                            "snippet": "\u001b[90m   at \u001b[39m../pages/BasePage.ts:120\n\n\u001b[0m \u001b[90m 118 |\u001b[39m\n \u001b[90m 119 |\u001b[39m   \u001b[36masync\u001b[39m waitForVisible(locator\u001b[33m:\u001b[39m \u001b[33mLocator\u001b[39m\u001b[33m,\u001b[39m timeout \u001b[33m=\u001b[39m \u001b[35m10\u001b[39m_000)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 120 |\u001b[39m     \u001b[36mawait\u001b[39m locator\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m\u001b[33m,\u001b[39m timeout })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 121 |\u001b[39m   }\n \u001b[90m 122 |\u001b[39m\n \u001b[90m 123 |\u001b[39m   \u001b[36masync\u001b[39m waitForHidden(locator\u001b[33m:\u001b[39m \u001b[33mLocator\u001b[39m\u001b[33m,\u001b[39m timeout \u001b[33m=\u001b[39m \u001b[35m10\u001b[39m_000)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\u001b[0m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "/Users/maleeshagimhan/Downloads/playwright-framework-2/pages/BasePage.ts",
+                                "column": 19,
+                                "line": 120
+                              },
+                              "message": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('heading', { name: /sign in/i }) to be visible\u001b[22m\n\n\n\u001b[90m   at \u001b[39m../pages/BasePage.ts:120\n\n\u001b[0m \u001b[90m 118 |\u001b[39m\n \u001b[90m 119 |\u001b[39m   \u001b[36masync\u001b[39m waitForVisible(locator\u001b[33m:\u001b[39m \u001b[33mLocator\u001b[39m\u001b[33m,\u001b[39m timeout \u001b[33m=\u001b[39m \u001b[35m10\u001b[39m_000)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 120 |\u001b[39m     \u001b[36mawait\u001b[39m locator\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m\u001b[33m,\u001b[39m timeout })\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 121 |\u001b[39m   }\n \u001b[90m 122 |\u001b[39m\n \u001b[90m 123 |\u001b[39m   \u001b[36masync\u001b[39m waitForHidden(locator\u001b[33m:\u001b[39m \u001b[33mLocator\u001b[39m\u001b[33m,\u001b[39m timeout \u001b[33m=\u001b[39m \u001b[35m10\u001b[39m_000)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\u001b[0m\n\u001b[2m    at LoginPage.waitForVisible (/Users/maleeshagimhan/Downloads/playwright-framework-2/pages/BasePage.ts:120:19)\u001b[22m\n\u001b[2m    at LoginPage.isLoaded (/Users/maleeshagimhan/Downloads/playwright-framework-2/pages/LoginPage.ts:34:16)\u001b[22m\n\u001b[2m    at LoginPage.open (/Users/maleeshagimhan/Downloads/playwright-framework-2/pages/LoginPage.ts:44:16)\u001b[22m\n\u001b[2m    at /Users/maleeshagimhan/Downloads/playwright-framework-2/tests/login.spec.ts:9:5\u001b[22m"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-06-13T19:24:43.937Z",
+                          "annotations": [],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "/Users/maleeshagimhan/Downloads/playwright-framework-2/test-results/login-Login-Page-Successfu-0c8de-and-land-on-dashboard-smoke-chromium/test-failed-1.png"
+                            },
+                            {
+                              "name": "video",
+                              "contentType": "video/webm",
+                              "path": "/Users/maleeshagimhan/Downloads/playwright-framework-2/test-results/login-Login-Page-Successfu-0c8de-and-land-on-dashboard-smoke-chromium/video.webm"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "/Users/maleeshagimhan/Downloads/playwright-framework-2/test-results/login-Login-Page-Successfu-0c8de-and-land-on-dashboard-smoke-chromium/error-context.md"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "/Users/maleeshagimhan/Downloads/playwright-framework-2/pages/BasePage.ts",
+                            "column": 19,
+                            "line": 120
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "41d3fd2474a19feb00a1-e33e1bee89f3cdecb723",
+                  "file": "login.spec.ts",
+                  "line": 16,
+                  "column": 9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-06-13T19:24:43.496Z",
+    "duration": 16492.865999999998,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}
